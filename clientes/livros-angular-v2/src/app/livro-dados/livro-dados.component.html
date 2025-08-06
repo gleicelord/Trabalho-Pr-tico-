@@ -1,0 +1,26 @@
+<main>
+  <h1>Cadastro de Livro</h1>
+  <form (ngSubmit)="salvar()">
+    <div>
+      <label for="titulo">Título:</label>
+      <input id="titulo" [(ngModel)]="titulo" name="titulo" required />
+    </div>
+    <div>
+      <label for="resumo">Resumo:</label>
+      <textarea id="resumo" [(ngModel)]="resumo" name="resumo" required></textarea>
+    </div>
+    <div>
+      <label for="autores">Autores (separados por vírgula):</label>
+      <input id="autores" [(ngModel)]="autores" name="autores" required />
+    </div>
+    <div>
+      <label for="codEditora">Editora:</label>
+      <select id="codEditora" [(ngModel)]="codEditora" name="codEditora" required>
+        <option *ngFor="let editora of editoras" [value]="editora.codEditora">
+          {{ editora.nome }}
+        </option>
+      </select>
+    </div>
+    <button type="submit">Salvar</button>
+  </form>
+</main>
