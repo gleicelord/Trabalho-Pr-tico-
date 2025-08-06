@@ -1,9 +1,0 @@
-body {
-  font-family: 'Segoe UI', Tahoma, sans-serif;
-  margin: 0;
-  background-color: #f8f9fa;
-  color: #333;
-}
-nav a:hover {
-  text-decoration: underline;
-}
